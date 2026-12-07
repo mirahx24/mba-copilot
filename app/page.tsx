@@ -844,7 +844,7 @@ export default function Home() {
               onMouseDown={handleMouseDown}
               className="absolute top-0 right-0 w-1 h-full cursor-col-resize hover:bg-columbia-400 transition-colors group"
               style={{
-                backgroundColor: isResizing ? '#93c5fd' : 'transparent'
+                backgroundColor: isResizing ? '#ffab94' : 'transparent'
               }}
             >
               <div className="absolute top-0 right-0 w-1 h-full group-hover:w-1 group-hover:bg-columbia-500" />

@@ -5,7 +5,7 @@ description: Set up, finish setting up, or repair a student's MBA Copilot — fr
 
 # Set up an MBA Copilot
 
-You're helping a student who is probably **not technical** put their own MBA Copilot online.
+You're helping a student who is **technical** put their own MBA Copilot online.
 They forked this repo on GitHub, cloned their fork to this folder and opened it in VS Code, where
 you run as their Claude Code or Codex extension. By the end, their copilot runs on Vercel at their
 own web address, with their own keys.
